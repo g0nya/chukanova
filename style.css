@@ -1,0 +1,288 @@
+/* Общие стили */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: rgb(36, 102, 162);
+}
+
+/* Верхняя панель */
+.top_dock {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    height: 100px;
+    background-color: rgb(150, 197, 247);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+
+}
+
+table {
+    width: 100%;
+    position: relative;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+
+/* Обертка для содержимого */
+.wrapper {
+    width: 450px;
+    background-color: rgb(150, 197, 247);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+/* Заголовок */
+.wrapper h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+/* Поля ввода */
+.wrapper .input-log {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+}
+
+/* Стили для полей ввода */
+.input-log input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 60px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-log input::placeholder {
+    color: white;
+}
+
+.input-log i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+/* Запомнить меня */
+.wrapper .remember {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    /* Исправлено на правильный формат */
+    margin: -15px 0 15px;
+}
+
+/* Кнопка */
+.wrapper .btn {
+    width: 100%;
+    height: 45px;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10 rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Верхнее меню */
+.top_menu {
+    height: 100px;
+    width: 30%;
+    background-color: purple;
+    color: #fff;
+    border-radius: 10px;
+    padding: 15px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Навигация */
+.nav {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    padding: 20px;
+
+}
+
+.nav li {
+    display: inline;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav a:hover {
+    color: lightgreen;
+}
+
+/* Фоновый круг */
+.circle_background {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(40%, 150%);
+    width: 300px;
+    height: 300px;
+    background: rgb(150, 197, 247);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* QR-код */
+/* QR-код */
+.qr-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+
+.qr {
+    position: absolute;
+    margin: 0 auto;
+    left: 105px;
+    /* Сдвигаем QR-код влево */
+    transform: translate(-50%, -45.6%);
+    /* Настройте это значение при необходимости */
+    top: 0px;
+}
+
+.qr img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.qr p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    /* Центрирование текста */
+}
+
+
+.main-info {
+    margin-left: 20px;
+    position: absolute;
+    margin: 0%;
+    left: 10px;
+    top: 150px;
+
+} 
+
+.main-info img {
+    width: 470px;
+    height: 360px;
+    object-fit: contain;
+}
+
+.main-info h1 {
+    text-align: center;
+}
+
+.main-info {
+    display: flex;
+    /* Включаем Flexbox */
+    justify-content: space-between;
+    /* Разделяем блоки по горизонтали */
+    align-items: flex-start;
+    /* Выравниваем элементы по верхнему краю */
+    gap: 20px;
+    /* Расстояние между блоками */
+    position: relative;
+    /* Сохраняем текущее позиционирование */
+    margin: 20px;
+    /* Отступы вокруг контейнера */
+    right: 250px;
+}
+
+.first-info,
+.two-info {
+    flex: 1;
+    /* Оба блока занимают равное пространство */
+    max-width: 45%;
+    /* Ограничиваем ширину каждого блока */
+    background-color: rgba(255, 255, 255, 0.1);
+    /* Для наглядности добавим фон */
+    padding: 10px;
+    /* Внутренние отступы */
+    border-radius: 10px;
+    /* Сглаженные углы */
+    color: white;
+    /* Цвет текста */
+}
+
+.two-info img {
+    width: 470px;
+    height: 350px;
+}
+
+.news {
+    display: grid;
+    /* Включаем Flexbox */
+    justify-content: space-between;
+    /* Разделяем блоки по горизонтали */
+    align-items: flex-start;
+    /* Выравниваем элементы по верхнему краю */
+    gap: 20px;
+    /* Расстояние между блоками */
+    position: absolute;
+    /* Сохраняем текущее позиционирование */
+    margin: 20px;
+    /* Отступы вокруг контейнера */
+    top: 150px;
+}
+
+.news h1 {
+    color: white;
+    display: flex;
+}
